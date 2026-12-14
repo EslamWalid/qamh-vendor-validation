@@ -1,0 +1,19 @@
+{
+  "tool_calls": [
+    {
+      "name": "lookup_vendor",
+      "args": {
+        "tax_id": "318-402-557",
+        "name": "El Nour Bakery Ingredients S.A.E.",
+        "iban": "EG17 0011 0263 6731 7787 7811 4280 3"
+      }
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input_tokens": 764,
+    "output_tokens": 332
+  },
+  "model": "gemini-3.6-flash",
+  "prompt_version": "extract_v2"
+}

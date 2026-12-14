@@ -1,0 +1,19 @@
+{
+  "tool_calls": [
+    {
+      "name": "lookup_vendor",
+      "args": {
+        "tax_id": "157-304-826",
+        "iban": "EG530068687802527651563829579",
+        "name": "Golden Seal Packaging Co."
+      }
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input_tokens": 742,
+    "output_tokens": 338
+  },
+  "model": "gemini-3.6-flash",
+  "prompt_version": "extract_v2"
+}

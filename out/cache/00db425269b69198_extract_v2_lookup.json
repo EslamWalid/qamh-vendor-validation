@@ -1,0 +1,19 @@
+{
+  "tool_calls": [
+    {
+      "name": "lookup_vendor",
+      "args": {
+        "tax_id": "204-118-375",
+        "iban": "EG42 0023 6226 2036 9974 1282 1722 6",
+        "name": "Delta Flour Mills Co."
+      }
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input_tokens": 787,
+    "output_tokens": 367
+  },
+  "model": "gemini-3.6-flash",
+  "prompt_version": "extract_v2"
+}

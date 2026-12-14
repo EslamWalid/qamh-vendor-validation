@@ -1,0 +1,19 @@
+{
+  "tool_calls": [
+    {
+      "name": "lookup_vendor",
+      "args": {
+        "tax_id": "295817364",
+        "name": "Sharqia Corrugated Boxes Co.",
+        "iban": "EG900023505813695040102201171"
+      }
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input_tokens": 841,
+    "output_tokens": 420
+  },
+  "model": "gemini-3.6-flash",
+  "prompt_version": "extract_v2"
+}

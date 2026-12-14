@@ -1,0 +1,19 @@
+{
+  "tool_calls": [
+    {
+      "name": "lookup_vendor",
+      "args": {
+        "name": "Upper Egypt Starch Company",
+        "iban": "",
+        "tax_id": "463-920-185"
+      }
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input_tokens": 768,
+    "output_tokens": 377
+  },
+  "model": "gemini-3.6-flash",
+  "prompt_version": "extract_v2"
+}

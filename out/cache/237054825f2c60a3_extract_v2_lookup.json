@@ -1,0 +1,19 @@
+{
+  "tool_calls": [
+    {
+      "name": "lookup_vendor",
+      "args": {
+        "tax_id": "417 362 08",
+        "name": "Misr Sweeteners Trading LLC",
+        "iban": "EG890037745802566906358338660"
+      }
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input_tokens": 699,
+    "output_tokens": 280
+  },
+  "model": "gemini-3.6-flash",
+  "prompt_version": "extract_v2"
+}
