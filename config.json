@@ -1,0 +1,19 @@
+{
+  "model": "gemini-3.6-flash",
+  "prompt_version": "extract_v2",
+  "timeout_seconds": 60,
+  "requests_per_minute": 10,
+  "max_attempts": 4,
+  "backoff_seconds": [2, 4, 8],
+  "max_requests_per_registration": 3,
+  "max_tool_rounds": 3,
+  "exchange_rate_egp_per_usd": 50.0,
+  "monthly_registrations": 40,
+  "prices": {
+    "input_usd_per_million_tokens": 0.75, 
+    "output_usd_per_million_tokens": 3.75,
+    "thinking_counted_as": "output",
+    "source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "read_on": "VERIFY-AND-FILL-IN-DATE"
+  }
+}
